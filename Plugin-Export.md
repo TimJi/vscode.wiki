@@ -1,3 +1,5 @@
+Command + Shift + p
+>Shell Command: Install 'code' command in PATH
 ```
 [createInstance] extensionManagementService depends on downloadService which is NOT registered.
 code --install-extension Angular.ng-template
